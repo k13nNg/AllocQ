@@ -113,6 +113,13 @@ C. Mastroianni, F. Plastina, J. Settino, and A. Vinci,
 "Efficient Variational Quantum Algorithms for the Generalized Assignment Problem,"
 arXiv preprint [arXiv:2511.02739](https://arxiv.org/abs/2511.02739), 2025.
 
-## Author
-
-Kien Nguyen, University of Waterloo
+```bibtex
+@misc{mastroianni2025efficient,
+  title         = {Efficient Variational Quantum Algorithms for the Generalized Assignment Problem},
+  author        = {Mastroianni, C. and Plastina, F. and Settino, J. and Vinci, A.},
+  year          = {2025},
+  eprint        = {2511.02739},
+  archivePrefix = {arXiv},
+  url           = {[https://arxiv.org/abs/2511.02739](https://arxiv.org/abs/2511.02739)}
+}
+```
