@@ -1,4 +1,4 @@
-# Quantum-Assisted Resource Allocation for Multi-Agent AI Systems
+# AllocQ
 
 Can quantum optimization efficiently solve resource-constrained task allocation in
 multi-agent AI systems? This repository explores that question by formulating the
